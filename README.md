@@ -1,16 +1,13 @@
-## Hi there 👋
+# 👋 Olá! Eu sou o Carlos
 
-<!--
-**karlinhosas56/karlinhosas56** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📍 Curitiba - PR
 
-Here are some ideas to get you started:
+💻 Estudando VBA, Excel e Access
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Criando um sistema de gestão para loja de tecidos e armarinhos
+
+📊 Projetos em andamento:
+- Cadastro de clientes em Excel VBA (formulário frmClientes)
+- Planilha de controle financeiro empresarial em Excel, com dashboard, livro caixa, contas a pagar e receber e fluxo de caixa
+
+🔎 Buscando oportunidades como Assistente Administrativo
